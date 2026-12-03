@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2ALL — Tech talent, for everyone</title>
+<meta name="description" content="2ALL connects designers, editors and developers with the people who need them. Free for everyone, with safe spaces for young members.">
+<meta name="theme-color" content="#6D1A36">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+(function(){try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;var l=localStorage.getItem('l')||((navigator.language||'').indexOf('ar')==0?'ar':'en');document.documentElement.lang=l;document.documentElement.dir=l=='ar'?'rtl':'ltr'}catch(e){}})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="pg"></div>
+<header id="nav"></header>
+<main id="main" tabindex="-1"><div class="page"><div class="w"><div class="sp2" role="status" aria-label="Loading"></div></div></div></main>
+<footer id="foot"></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">2ALL needs JavaScript. / الموقع يحتاج JavaScript.</p></noscript>
+<script>
+(function () {
+  var m = document.getElementById('main');
+  function msg(h, p) { m.innerHTML = '<div class="page"><div class="w"><div class="card1 cd"><h1 style="font-size:26px">' + h + '</h1><p class="mu">' + p + '</p></div></div></div>'; }
+  if (location.protocol === 'file:') {
+    msg('Open it through a local server', 'Browsers block this site when you double-click index.html. In the project folder run <code>python3 -m http.server 8000</code> and open <b>http://localhost:8000</b>, or use the VS Code “Live Server” extension.<br><br>المتصفح بيمنع الموقع لو فتحت الملف بالضغط عليه مرتين. شغّل سيرفر محلي (python3 -m http.server 8000) وافتح http://localhost:8000 أو استخدم إضافة Live Server في VS Code.');
+    return;
+  }
+  window.__boot = setTimeout(function () { if (!window.__ok) msg('The site could not load', 'Press F12, open the Console tab and send me the red error.<br><br>اضغط F12 وافتح Console وابعتلي الخطأ الأحمر.'); }, 6000);
+})();
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
